@@ -4,7 +4,11 @@ English · [Italiano](README.it.md)
 
 A free, interactive 3D atlas of the human body: a native app for macOS, iPhone and iPad with a custom Metal renderer, the website [anatomia3d.app](https://anatomia3d.app), and an MCP server that lets AI assistants look up a structure and open its 3D model in the conversation.
 
-![Skeleton, translucent muscles, arteries and veins](Docs/images/hero.png)
+![Muscles fade away to the skeleton, which then separates into its bones](Docs/images/atlas.gif)
+
+**[Open the atlas in your browser](https://anatomia3d.app)** · **[Download for Mac](https://github.com/alessandrobusoli98-art/anatomia3d/releases/latest)** (macOS 15 or later, Apple Silicon, notarized by Apple) · **[Add it to Claude](#connect-the-mcp-server)**
+
+*Rendered with the app's own engine from the published atlas.*
 
 ## What it does
 
@@ -17,6 +21,8 @@ A free, interactive 3D atlas of the human body: a native app for macOS, iPhone a
 The app interface and most documentation are in Italian. The website is in Italian and English.
 
 This is a study tool. It is not a medical device and gives no diagnosis or treatment advice.
+
+![Skeleton, translucent muscles, arteries and veins](Docs/images/hero.png)
 
 ## Build the app
 

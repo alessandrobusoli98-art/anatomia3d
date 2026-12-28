@@ -2,6 +2,10 @@
 
 [English](README.md) · Italiano
 
+![I muscoli svaniscono e lo scheletro si apre nelle sue ossa](Docs/images/atlas.gif)
+
+**[Apri l'atlante nel browser](https://anatomia3d.app)** · **[Scarica per Mac](https://github.com/alessandrobusoli98-art/anatomia3d/releases/latest)** (macOS 15 o successivo, Apple Silicon, autenticata da Apple)
+
 Atlante anatomico tridimensionale nativo per macOS. Swift, SwiftUI e un renderer
 Metal scritto su misura. Esplora l'intero corpo umano passando da ossa a muscoli,
 tendini, legamenti, nervi e vasi, isolando e sezionando ogni struttura.
