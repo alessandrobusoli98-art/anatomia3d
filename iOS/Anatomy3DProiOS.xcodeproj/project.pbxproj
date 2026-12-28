@@ -1,0 +1,245 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* PBXBuildFile */
+		APPSWIFTBUILD00000000000 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = APPSWIFTFILE000000000000 /* App.swift */; };
+		PACKAGEBUILD000000000000 /* AnatomyUI in Frameworks */ = {isa = PBXBuildFile; productRef = PACKAGEPRODUCT0000000000 /* AnatomyUI */; };
+		ASSETSBUILD00000000000000 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ASSETSFILE0000000000000 /* Assets.xcassets */; };
+		PRIVACYBUILD0000000000000 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = PRIVACYFILE000000000000 /* PrivacyInfo.xcprivacy */; };
+
+/* PBXFileReference */
+		APPSWIFTFILE000000000000 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		ASSETSFILE0000000000000 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		PRIVACYFILE000000000000 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		INFOPLISTFILE0000000000 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		SIGNCONFIGFILE000000000 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		PRODUCTREF00000000000000 /* Anatomy3DPro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Anatomy3DPro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+
+/* PBXFrameworksBuildPhase */
+		FRAMEWORKSPHASE000000000 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				PACKAGEBUILD000000000000 /* AnatomyUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+/* PBXGroup */
+		MAINGROUP000000000000000 = {
+			isa = PBXGroup;
+			children = (
+				APPGROUP0000000000000000 /* App */,
+				SIGNCONFIGFILE000000000 /* Signing.xcconfig */,
+				PRODUCTSGROUP00000000000 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		APPGROUP0000000000000000 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				APPSWIFTFILE000000000000 /* App.swift */,
+				ASSETSFILE0000000000000 /* Assets.xcassets */,
+				INFOPLISTFILE0000000000 /* Info.plist */,
+				PRIVACYFILE000000000000 /* PrivacyInfo.xcprivacy */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		PRODUCTSGROUP00000000000 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				PRODUCTREF00000000000000 /* Anatomy3DPro.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+
+/* PBXNativeTarget */
+		TARGET000000000000000000 /* Anatomy3DProiOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BUILDCONFIGLISTTARGET000;
+			buildPhases = (
+				SOURCESPHASE000000000000,
+				FRAMEWORKSPHASE000000000,
+				RESOURCESPHASE0000000000,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = Anatomy3DProiOS;
+			packageProductDependencies = (
+				PACKAGEPRODUCT0000000000 /* AnatomyUI */,
+			);
+			productName = Anatomy3DPro;
+			productReference = PRODUCTREF00000000000000 /* Anatomy3DPro.app */;
+			productType = "com.apple.product-type.application";
+		};
+
+/* PBXProject */
+		ROOTOBJECT00000000000000 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1700;
+				LastUpgradeCheck = 1700;
+			};
+			buildConfigurationList = BUILDCONFIGLISTPROJECT00;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = it;
+			hasScannedForEncodings = 0;
+			knownRegions = (it, en, Base);
+			mainGroup = MAINGROUP000000000000000;
+			packageReferences = (
+				PACKAGEREF00000000000000 /* XCLocalSwiftPackageReference */,
+			);
+			productRefGroup = PRODUCTSGROUP00000000000;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TARGET000000000000000000 /* Anatomy3DProiOS */,
+			);
+		};
+
+/* PBXResourcesBuildPhase */
+		RESOURCESPHASE0000000000 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ASSETSBUILD00000000000000 /* Assets.xcassets in Resources */,
+				PRIVACYBUILD0000000000000 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+/* PBXSourcesBuildPhase */
+		SOURCESPHASE000000000000 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				APPSWIFTBUILD00000000000 /* App.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+/* XCBuildConfiguration */
+		DEBUGPROJECT000000000000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		RELEASEPROJECT0000000000 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DEBUGTARGET0000000000000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.anatomia3d;
+				PRODUCT_NAME = Anatomy3DPro;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		RELEASETARGET00000000000 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = SIGNCONFIGFILE000000000 /* Signing.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.anatomia3d;
+				PRODUCT_NAME = Anatomy3DPro;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+
+/* XCConfigurationList */
+		BUILDCONFIGLISTPROJECT00 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DEBUGPROJECT000000000000 /* Debug */,
+				RELEASEPROJECT0000000000 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BUILDCONFIGLISTTARGET000 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DEBUGTARGET0000000000000 /* Debug */,
+				RELEASETARGET00000000000 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+/* XCLocalSwiftPackageReference */
+		PACKAGEREF00000000000000 /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+
+/* XCSwiftPackageProductDependency */
+		PACKAGEPRODUCT0000000000 /* AnatomyUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AnatomyUI;
+		};
+	};
+	rootObject = ROOTOBJECT00000000000000;
+}

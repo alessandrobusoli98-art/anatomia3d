@@ -1,0 +1,75 @@
+Anatomy 3D Pro / Anatomia 3D
+Copyright 2026 Alessandro Busoli
+
+SOURCE CODE
+The source code in this repository is licensed under the Apache License,
+Version 2.0 (see LICENSE). The licences below apply to data, text and images.
+
+ANATOMICAL GEOMETRY
+The repository holds no anatomical meshes. The app downloads the published
+atlas from https://anatomia3d.app, or imports a dataset. The preview images in
+web/public/preview and the renders in Docs/images are made from that atlas and
+follow the licence of the models they show.
+
+* BodyParts3D, (c) The Database Center for Life Science licensed under
+  CC Attribution 4.0 International.
+  https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html
+  https://creativecommons.org/licenses/by/4.0/
+  Changes: vertices welded, normals recomputed, levels of detail generated,
+  reoriented, some tendons split from their muscles.
+
+* Z-Anatomy (Okubo K., Kervyn G.), doi:10.5281/zenodo.4953712, itself derived
+  from BodyParts3D. Everything derived from it here, including modifications
+  and reconstructions, is under CC BY-SA 4.0.
+  https://creativecommons.org/licenses/by-sa/4.0/
+  Full text: Docs/licenze/CC-BY-SA-4.0.txt
+  Changes: attachment areas projected onto the bones of this atlas; muscles,
+  nerves, vessels, ligaments and lung lobes repositioned, warped, simplified or
+  mirrored.
+  Which structures: concept identifiers starting with ZA, TD or TB, plus the
+  reconstructions that cite Z-Anatomy (for example the patellar ligaments).
+  The rule is in Sources/AnatomyCore/GeometryLicense.swift and is explained in
+  Docs/DATASETS.md. Images showing several structures at once, such as those in
+  Docs/images, include these models and are under CC BY-SA 4.0.
+
+* Reconstructions made by this project without Z-Anatomy shapes: CC BY 4.0,
+  "Anatomia 3D - anatomia3d.app".
+
+NAMES AND TEXT
+* Entries written by this project (Sources/AnatomyImport/Resources/curated_*.tsv):
+  CC BY 4.0, "Anatomia 3D - anatomia3d.app".
+* Concept identifiers and English names: Foundational Model of Anatomy
+  (University of Washington), as distributed with BodyParts3D.
+* Scripts/dataset/wikidata-fma-labels-2026-11-05.csv: Wikidata, CC0 1.0.
+
+TRADEMARKS
+The project name, logo and app icon identify the official builds. As stated in
+section 6 of the Apache License, no trademark rights are granted.
+
+THIRD-PARTY CODE
+* The glass logo effect (web/components/GlassLogoReveal.tsx,
+  Sources/AnatomyUI/Resources/GlassReveal.metal, Sources/AnatomyUI/GlassReveal.swift)
+  is adapted from zanwei/glass-icon-reveal,
+  https://github.com/zanwei/glass-icon-reveal, under the MIT License:
+
+  MIT License
+
+  Copyright (c) 2026 Zanwei Guo
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.

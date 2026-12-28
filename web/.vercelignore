@@ -1,0 +1,4 @@
+node_modules
+.next
+# Variabili locali (token OIDC di Vercel): mai nel pacchetto caricato
+.env*

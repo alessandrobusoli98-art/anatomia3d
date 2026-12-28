@@ -1,0 +1,39 @@
+# Prodotti di compilazione
+.build/
+build/
+iOS/build/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# Sito: dipendenze, build e segreti
+web/node_modules/
+web/.next/
+web/.vercel/
+web/.env*
+web/next-env.d.ts
+web/tsconfig.tsbuildinfo
+
+# Generati dall'atlante con a3dtool (export-web, export-districts.sh,
+# export-hero.sh, pack-dataset): si rigenerano, e a ogni revisione del
+# dataset cambierebbero centinaia di MB di binari nella storia. L'archivio
+# dell'atlante pubblicato si conserva come asset delle release GitHub.
+web/public/models/
+web/public/data/
+web/public/dl/*.a3dz
+web/public/dl/*.dmg
+web/lib/model-versions.json
+
+.DS_Store
+
+# Cache di indice finite dentro il progetto Xcode
+iOS/Anatomy3DProiOS.xcodeproj/-Xcc/
+
+# Pannello MCP compilato da web/widget con scripts/build-widget.mjs
+web/public/mcp/pannello.js
+web/lib/widget-version.json
+__pycache__/
+
+# Pacchetto dei modelli liberi: si rigenera con a3dtool export-open-models
+web/public/dl/*.zip

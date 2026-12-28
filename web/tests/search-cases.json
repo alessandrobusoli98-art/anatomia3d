@@ -1,0 +1,16 @@
+{
+  "_": "Casi di ricerca condivisi: il primo risultato atteso sul campione in fixtures/. Li verificano web/tests/search.test.mts (lib/data.ts) e Tests/AnatomyTests/SearchRankingTests.swift (SearchRanking): le due implementazioni devono restare d'accordo.",
+  "cases": [
+    { "q": "soleo", "top": "FMA22558" },
+    { "q": "musculus soleus", "top": "FMA22558" },
+    { "q": "right soleus", "top": "FMA22558" },
+    { "q": "tendine d'Achille", "top": "FMA258847" },
+    { "q": "tendine d’Achille", "top": "FMA258847" },
+    { "q": "l'arco aortico", "top": "FMA3768" },
+    { "q": "femore", "top": "FMA24474" },
+    { "q": "legamento nucale", "top": "ZLE3BC5A" },
+    { "q": "muscolo deltoide", "top": "FMA34684" },
+    { "q": "nervo cutaneo mediale dell’avambraccio", "top": "ZAB11DCE" },
+    { "q": "FMA24474", "top": "FMA24474" }
+  ]
+}

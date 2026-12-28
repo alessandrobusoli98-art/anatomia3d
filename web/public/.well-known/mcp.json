@@ -1,0 +1,41 @@
+{
+  "name": "anatomia-3d",
+  "title": "Anatomia 3D",
+  "description": "Interactive 3D atlas of human anatomy: search any of 1,658 separate structures of the human body, read its full anatomical entry and open an interactive three-dimensional panel inside the conversation. Free, no account.",
+  "version": "1.0.0",
+  "servers": [
+    {
+      "url": "https://anatomia3d.app/api/mcp",
+      "transport": "streamable-http"
+    }
+  ],
+  "documentation": "https://anatomia3d.app/llms.txt",
+  "capabilities": {
+    "tools": true,
+    "resources": true
+  },
+  "websiteUrl": "https://anatomia3d.app",
+  "privacyPolicyUrl": "https://anatomia3d.app/en/privacy",
+  "termsOfServiceUrl": "https://anatomia3d.app/en/terms",
+  "contactEmail": "info@raiseyouraudience.com",
+  "provider": {
+    "name": "Raise Your Audience",
+    "url": "https://raiseyouraudience.com"
+  },
+  "categories": [
+    "education",
+    "health",
+    "reference",
+    "science"
+  ],
+  "authentication": {
+    "type": "none"
+  },
+  "iconUrl": "https://anatomia3d.app/icon.png",
+  "license": {
+    "data": "CC BY 4.0; CC BY-SA 4.0 for models derived from Z-Anatomy",
+    "attribution": "BodyParts3D, © The Database Center for Life Science, CC BY 4.0; Z-Anatomy (Okubo K., Kervyn G.), doi:10.5281/zenodo.4953712, modified, CC BY-SA 4.0",
+    "openModels": "https://anatomia3d.app/open-models"
+  },
+  "disclaimer": "Teaching and reference tool. Not a medical device: it provides no diagnosis or treatment advice and must not be used for clinical decisions."
+}

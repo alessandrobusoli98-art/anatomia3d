@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>it</string>
+    <key>CFBundleDisplayName</key><string>Anatomia 3D</string>
+    <key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleName</key><string>$(PRODUCT_NAME)</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.0.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSRequiresIPhoneOS</key><true/>
+
+    <!-- Nessuna crittografia oltre a HTTPS di sistema: evita la domanda
+         sulla conformità all'esportazione a ogni caricamento. -->
+    <key>ITSAppUsesNonExemptEncryption</key><false/>
+
+    <!-- Schermata di avvio: lo stesso fondo scuro del visualizzatore, così
+         l'apertura non lampeggia di bianco. -->
+    <key>UILaunchScreen</key>
+    <dict>
+        <key>UIColorName</key><string>LaunchBackground</string>
+    </dict>
+    <key>UIUserInterfaceStyle</key><string>Dark</string>
+
+    <key>UIApplicationSceneManifest</key>
+    <dict>
+        <key>UIApplicationSupportsMultipleScenes</key><true/>
+    </dict>
+
+    <!-- L'utente può portare dentro un proprio dataset dall'app File. -->
+    <key>UIFileSharingEnabled</key><true/>
+    <key>LSSupportsOpeningDocumentsInPlace</key><true/>
+
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationPortraitUpsideDown</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UIRequiredDeviceCapabilities</key>
+    <array><string>metal</string></array>
+    <key>NSHumanReadableCopyright</key>
+    <string>Geometria anatomica: BodyParts3D, © The Database Center for Life Science, CC BY 4.0; parti derivate da Z-Anatomy (Okubo K., Kervyn G.), modificate, CC BY-SA 4.0, scaricabili da anatomia3d.app/open-models.</string>
+</dict>
+</plist>

@@ -1,0 +1,200 @@
+[
+  {
+    "nameEN" : "Skeletal system",
+    "color" : [
+      0.92500001192092896,
+      0.90600001811981201,
+      0.84299999475479126
+    ],
+    "name" : "Scheletro",
+    "key" : 1,
+    "count" : 215
+  },
+  {
+    "key" : 2,
+    "count" : 480,
+    "name" : "Muscoli",
+    "nameEN" : "Muscular system",
+    "color" : [
+      0.68999999761581421,
+      0.33000001311302185,
+      0.31000000238418579
+    ]
+  },
+  {
+    "name" : "Tendini",
+    "key" : 3,
+    "color" : [
+      0.93000000715255737,
+      0.90499997138977051,
+      0.86000001430511475
+    ],
+    "count" : 171,
+    "nameEN" : "Tendons"
+  },
+  {
+    "color" : [
+      0.88999998569488525,
+      0.85500001907348633,
+      0.76899999380111694
+    ],
+    "count" : 260,
+    "nameEN" : "Ligaments",
+    "key" : 4,
+    "name" : "Legamenti"
+  },
+  {
+    "count" : 103,
+    "key" : 5,
+    "name" : "Cartilagini",
+    "nameEN" : "Cartilage",
+    "color" : [
+      0.77600002288818359,
+      0.83099997043609619,
+      0.85100001096725464
+    ]
+  },
+  {
+    "key" : 6,
+    "count" : 1,
+    "color" : [
+      0.68999999761581421,
+      0.74500000476837158,
+      0.77999997138977051
+    ],
+    "name" : "Articolazioni",
+    "nameEN" : "Joints"
+  },
+  {
+    "color" : [
+      0.94499999284744263,
+      0.84299999475479126,
+      0.33700001239776611
+    ],
+    "nameEN" : "Nervous system",
+    "count" : 218,
+    "key" : 7,
+    "name" : "Sistema nervoso"
+  },
+  {
+    "nameEN" : "Arteries",
+    "key" : 8,
+    "count" : 460,
+    "color" : [
+      0.79600000381469727,
+      0.15700000524520874,
+      0.14900000393390656
+    ],
+    "name" : "Arterie"
+  },
+  {
+    "name" : "Vene",
+    "nameEN" : "Veins",
+    "color" : [
+      0.23100000619888306,
+      0.3529999852180481,
+      0.65100002288818359
+    ],
+    "count" : 219,
+    "key" : 9
+  },
+  {
+    "color" : [
+      0.56000000238418579,
+      0.16500000655651093,
+      0.18500000238418579
+    ],
+    "key" : 10,
+    "name" : "Cuore",
+    "nameEN" : "Heart",
+    "count" : 23
+  },
+  {
+    "key" : 11,
+    "color" : [
+      0.72000002861022949,
+      0.4699999988079071,
+      0.49000000953674316
+    ],
+    "nameEN" : "Respiratory system",
+    "count" : 31,
+    "name" : "Apparato respiratorio"
+  },
+  {
+    "nameEN" : "Digestive system",
+    "name" : "Apparato digerente",
+    "key" : 12,
+    "count" : 84,
+    "color" : [
+      0.77999997138977051,
+      0.58399999141693115,
+      0.40799999237060547
+    ]
+  },
+  {
+    "key" : 13,
+    "name" : "Apparato urogenitale",
+    "nameEN" : "Urogenital system",
+    "count" : 18,
+    "color" : [
+      0.75999999046325684,
+      0.56000000238418579,
+      0.60000002384185791
+    ]
+  },
+  {
+    "count" : 4,
+    "color" : [
+      0.85000002384185791,
+      0.62000000476837158,
+      0.51999998092651367
+    ],
+    "nameEN" : "Endocrine system",
+    "name" : "Sistema endocrino",
+    "key" : 14
+  },
+  {
+    "count" : 1,
+    "name" : "Sistema linfatico",
+    "key" : 15,
+    "nameEN" : "Lymphatic system",
+    "color" : [
+      0.56000000238418579,
+      0.68999999761581421,
+      0.56000000238418579
+    ]
+  },
+  {
+    "name" : "Organi di senso",
+    "nameEN" : "Sense organs",
+    "key" : 16,
+    "count" : 26,
+    "color" : [
+      0.69800001382827759,
+      0.77999997138977051,
+      0.86299997568130493
+    ]
+  },
+  {
+    "key" : 17,
+    "name" : "Cute e tessuti superficiali",
+    "nameEN" : "Skin and superficial tissues",
+    "color" : [
+      0.90200001001358032,
+      0.77600002288818359,
+      0.68999999761581421
+    ],
+    "count" : 3
+  },
+  {
+    "name" : "Inserzioni",
+    "color" : [
+      0.98799997568130493,
+      0.98000001907348633,
+      0.96100002527236938
+    ],
+    "key" : 18,
+    "count" : 338,
+    "nameEN" : "Muscle attachments"
+  }
+]

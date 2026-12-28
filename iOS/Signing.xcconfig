@@ -1,0 +1,16 @@
+// Firma del codice per la pubblicazione su App Store.
+//
+// Per compilare sul simulatore non serve niente: la configurazione Debug
+// resta senza firma. Per installare su un dispositivo o caricare su App
+// Store Connect, scrivi qui il Team ID dell'account Apple Developer
+// (Membership → Team ID, dieci caratteri) e Xcode farà il resto.
+//
+//   ANATOMY_TEAM_ID = ABCDE12345
+//
+// Lasciandolo vuoto la configurazione Release compila senza firma, come
+// prima: utile per provare il build di rilascio sul simulatore.
+
+ANATOMY_TEAM_ID =
+
+DEVELOPMENT_TEAM = $(ANATOMY_TEAM_ID)
+CODE_SIGN_STYLE = Automatic
