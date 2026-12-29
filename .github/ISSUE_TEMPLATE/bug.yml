@@ -1,0 +1,21 @@
+name: Bug report
+description: The app, the website or the MCP server doesn't work as expected
+labels: [bug]
+body:
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options: [Website, Mac app, iPhone or iPad app, MCP server, a3dtool]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: App version and system, or browser

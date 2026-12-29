@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.alessandrobusoli98-art/anatomia3d",
+  "title": "Anatomia 3D",
+  "description": "3D atlas of human anatomy: search 2,655 structures, read their entries and open the 3D models.",
+  "version": "1.0.0",
+  "websiteUrl": "https://anatomia3d.app",
+  "repository": {
+    "url": "https://github.com/alessandrobusoli98-art/anatomia3d",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://anatomia3d.app/api/mcp"
+    }
+  ]
+}

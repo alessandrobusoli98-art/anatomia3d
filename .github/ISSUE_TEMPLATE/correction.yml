@@ -1,0 +1,24 @@
+name: Anatomical correction
+description: A name, entry or shape is wrong
+body:
+  - type: input
+    id: structure
+    attributes:
+      label: Structure
+      description: The identifier in the page address, or the name.
+      placeholder: FMA22558
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and what should it be?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A reference that supports the correction. Please don't paste text or figures from copyrighted atlases.
+    validations:
+      required: true
