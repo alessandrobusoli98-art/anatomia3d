@@ -1,8 +1,8 @@
-# Anatomy 3D Pro
+# Anatomy 3D Pro: open source 3D human anatomy atlas
 
 English · [Italiano](README.it.md)
 
-A free, interactive 3D atlas of the human body: a native app for macOS, iPhone and iPad with a custom Metal renderer, the website [anatomia3d.app](https://anatomia3d.app), and an MCP server that lets AI assistants look up a structure and open its 3D model in the conversation.
+A free, interactive 3D atlas of the human body for students, teachers, physiotherapists and trainers: a native app for macOS, iPhone and iPad with a custom Metal renderer, the website [anatomia3d.app](https://anatomia3d.app), and an MCP server that lets AI assistants look up a structure and open its 3D model in the conversation.
 
 ![Muscles fade away to the skeleton, which then separates into its bones](Docs/images/atlas.gif)
 
